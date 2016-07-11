@@ -44,3 +44,4 @@ Brandon is an extreme sports enthusiast. He wants to get quality action video of
 1. [AR Drone](http://ardrone2.parrot.com/) (drone with "Director Mode" high-level flight controls)
 1. [DJI Phantom](http://www.dji.com/product/phantom-2-vision-plus) (drone with GPS and camera gimbal)
 1. [ArduPilot](http://ardupilot.com/) (open source piloting hardware and software)
+1. [AirDog](https://www.airdog.com/) (Action sports camera drone with sport-specific follow modes)
